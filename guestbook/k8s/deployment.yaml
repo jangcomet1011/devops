@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: web
-          image: ghcr.io/jangcomet1011/guestbook:v1
+          image: ghcr.io/jangcomet1011/guestbook:d5d5de4
           ports:
             - containerPort: 5000
           envFrom:
